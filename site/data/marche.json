@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T12:46:54+00:00",
+ "maj": "2026-12-18T21:59:32+00:00",
  "instruments": [
   {
    "id": "sp500",
@@ -7,14 +7,10 @@
    "groupe": "Actions",
    "unite": "pts",
    "mode_variation": "pct",
-   "valeur": 7196.60009765625,
-   "date": "2026-12-17",
-   "variation_7j": 2.13,
+   "valeur": 7301.330078125,
+   "date": "2026-12-18",
+   "variation_7j": 3.33,
    "serie": [
-    [
-     "2026-09-24",
-     7704.1299
-    ],
     [
      "2026-09-25",
      7743.4102
@@ -250,6 +246,10 @@
     [
      "2026-12-17",
      7196.6001
+    ],
+    [
+     "2026-12-18",
+     7301.3301
     ]
    ],
    "source": "Yahoo Finance",
@@ -261,14 +261,10 @@
    "groupe": "Actions",
    "unite": "pts",
    "mode_variation": "pct",
-   "valeur": 24420.1796875,
-   "date": "2026-12-17",
-   "variation_7j": 4.65,
+   "valeur": 24888.1796875,
+   "date": "2026-12-18",
+   "variation_7j": 5.51,
    "serie": [
-    [
-     "2026-09-24",
-     26939.3691
-    ],
     [
      "2026-09-25",
      27068.7207
@@ -504,6 +500,10 @@
     [
      "2026-12-17",
      24420.1797
+    ],
+    [
+     "2026-12-18",
+     24888.1797
     ]
    ],
    "source": "Yahoo Finance",
@@ -515,9 +515,9 @@
    "groupe": "Actions",
    "unite": "pts",
    "mode_variation": "pct",
-   "valeur": 8126.89013671875,
+   "valeur": 8154.31005859375,
    "date": "2026-12-18",
-   "variation_7j": -1.26,
+   "variation_7j": -0.92,
    "serie": [
     [
      "2026-09-28",
@@ -757,7 +757,7 @@
     ],
     [
      "2026-12-18",
-     8126.8901
+     8154.3101
     ]
    ],
    "source": "Yahoo Finance",
@@ -769,9 +769,9 @@
    "groupe": "Actions",
    "unite": "pts",
    "mode_variation": "pct",
-   "valeur": 6093.740234375,
+   "valeur": 6120.58984375,
    "date": "2026-12-18",
-   "variation_7j": 0.3,
+   "variation_7j": 0.74,
    "serie": [
     [
      "2026-09-28",
@@ -1011,7 +1011,7 @@
     ],
     [
      "2026-12-18",
-     6093.7402
+     6120.5898
     ]
    ],
    "source": "Yahoo Finance",
@@ -1023,10 +1023,14 @@
    "groupe": "Actions",
    "unite": "pts",
    "mode_variation": "pct",
-   "valeur": 60482.3515625,
-   "date": "2026-12-18",
-   "variation_7j": 5.07,
+   "valeur": 59765.9609375,
+   "date": "2026-12-17",
+   "variation_7j": -0.08,
    "serie": [
+    [
+     "2026-09-17",
+     64136.25
+    ],
     [
      "2026-09-18",
      65018.9492
@@ -1262,10 +1266,6 @@
     [
      "2026-12-17",
      59765.9609
-    ],
-    [
-     "2026-12-18",
-     60482.3516
     ]
    ],
    "source": "Yahoo Finance",
@@ -1277,14 +1277,10 @@
    "groupe": "Actions",
    "unite": "$",
    "mode_variation": "pct",
-   "valeur": 57.529998779296875,
-   "date": "2026-12-17",
-   "variation_7j": 0.93,
+   "valeur": 57.04999923706055,
+   "date": "2026-12-18",
+   "variation_7j": -0.44,
    "serie": [
-    [
-     "2026-09-24",
-     67.25
-    ],
     [
      "2026-09-25",
      67.98
@@ -1520,6 +1516,10 @@
     [
      "2026-12-17",
      57.53
+    ],
+    [
+     "2026-12-18",
+     57.05
     ]
    ],
    "source": "Yahoo Finance",
@@ -1531,14 +1531,10 @@
    "groupe": "Taux",
    "unite": "%",
    "mode_variation": "pts",
-   "valeur": 4.9710001945495605,
-   "date": "2026-12-17",
-   "variation_7j": 0.042,
+   "valeur": 4.979000091552734,
+   "date": "2026-12-18",
+   "variation_7j": 0.096,
    "serie": [
-    [
-     "2026-09-24",
-     5.162
-    ],
     [
      "2026-09-25",
      5.184
@@ -1774,6 +1770,10 @@
     [
      "2026-12-17",
      4.971
+    ],
+    [
+     "2026-12-18",
+     4.979
     ]
    ],
    "source": "Yahoo Finance",
@@ -2293,9 +2293,9 @@
    "groupe": "Matières premières",
    "unite": "$",
    "mode_variation": "pct",
-   "valeur": 3676.300048828125,
+   "valeur": 3674.60009765625,
    "date": "2026-12-18",
-   "variation_7j": -1.8,
+   "variation_7j": -1.85,
    "serie": [
     [
      "2026-09-25",
@@ -2535,7 +2535,7 @@
     ],
     [
      "2026-12-18",
-     3676.3
+     3674.6001
     ]
    ],
    "source": "Yahoo Finance",
@@ -2547,9 +2547,9 @@
    "groupe": "Matières premières",
    "unite": "$",
    "mode_variation": "pct",
-   "valeur": 42.814998626708984,
+   "valeur": 43.095001220703125,
    "date": "2026-12-18",
-   "variation_7j": -1.1,
+   "variation_7j": -0.46,
    "serie": [
     [
      "2026-09-25",
@@ -2789,7 +2789,7 @@
     ],
     [
      "2026-12-18",
-     42.815
+     43.095
     ]
    ],
    "source": "Yahoo Finance",
@@ -2801,9 +2801,9 @@
    "groupe": "Matières premières",
    "unite": "$",
    "mode_variation": "pct",
-   "valeur": 87.2300033569336,
+   "valeur": 88.20999908447266,
    "date": "2026-12-18",
-   "variation_7j": 2.9,
+   "variation_7j": 4.06,
    "serie": [
     [
      "2026-09-25",
@@ -3043,7 +3043,7 @@
     ],
     [
      "2026-12-18",
-     87.23
+     88.21
     ]
    ],
    "source": "Yahoo Finance",
@@ -3055,14 +3055,10 @@
    "groupe": "Devises",
    "unite": "$",
    "mode_variation": "pct",
-   "valeur": 1.0711,
-   "date": "2026-12-17",
-   "variation_7j": -1.33,
+   "valeur": 1.0704,
+   "date": "2026-12-18",
+   "variation_7j": -1.07,
    "serie": [
-    [
-     "2026-09-25",
-     1.1403
-    ],
     [
      "2026-09-28",
      1.1378
@@ -3298,6 +3294,10 @@
     [
      "2026-12-17",
      1.0711
+    ],
+    [
+     "2026-12-18",
+     1.0704
     ]
    ],
    "source": "Banque centrale européenne",
@@ -3309,9 +3309,9 @@
    "groupe": "Crypto",
    "unite": "€",
    "mode_variation": "pct",
-   "valeur": 41499.171875,
+   "valeur": 43114.05859375,
    "date": "2026-12-18",
-   "variation_7j": -4.61,
+   "variation_7j": -0.9,
    "serie": [
     [
      "2026-10-20",
@@ -3551,7 +3551,7 @@
     ],
     [
      "2026-12-18",
-     41499.1719
+     43114.0586
     ]
    ],
    "source": "Yahoo Finance",
@@ -3563,9 +3563,9 @@
    "groupe": "Crypto",
    "unite": "€",
    "mode_variation": "pct",
-   "valeur": 1341.780029296875,
+   "valeur": 1429.4000244140625,
    "date": "2026-12-18",
-   "variation_7j": -0.08,
+   "variation_7j": 6.45,
    "serie": [
     [
      "2026-10-20",
@@ -3805,7 +3805,7 @@
     ],
     [
      "2026-12-18",
-     1341.78
+     1429.4
     ]
    ],
    "source": "Yahoo Finance",
