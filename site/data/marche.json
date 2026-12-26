@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T13:04:33+00:00",
+ "maj": "2026-12-26T21:50:34+00:00",
  "instruments": [
   {
    "id": "sp500",
@@ -2040,13 +2040,9 @@
    "unite": "%",
    "mode_variation": "pts",
    "valeur": 2.75,
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "variation_7j": 0.25,
    "serie": [
-    [
-     "2026-10-27",
-     2.5
-    ],
     [
      "2026-10-28",
      2.5
@@ -2282,10 +2278,14 @@
     [
      "2026-12-25",
      2.75
+    ],
+    [
+     "2026-12-26",
+     2.75
     ]
    ],
    "source": "Banque centrale européenne",
-   "statut": "ancien"
+   "statut": "ok"
   },
   {
    "id": "or",
@@ -3309,9 +3309,9 @@
    "groupe": "Crypto",
    "unite": "€",
    "mode_variation": "pct",
-   "valeur": 46055.51953125,
+   "valeur": 45979.30078125,
    "date": "2026-12-26",
-   "variation_7j": 4.44,
+   "variation_7j": 4.26,
    "serie": [
     [
      "2026-10-28",
@@ -3551,7 +3551,7 @@
     ],
     [
      "2026-12-26",
-     46055.5195
+     45979.3008
     ]
    ],
    "source": "Yahoo Finance",
@@ -3563,9 +3563,9 @@
    "groupe": "Crypto",
    "unite": "€",
    "mode_variation": "pct",
-   "valeur": 1472.3199462890625,
+   "valeur": 1469.449951171875,
    "date": "2026-12-26",
-   "variation_7j": 0.47,
+   "variation_7j": 0.28,
    "serie": [
     [
      "2026-10-28",
@@ -3805,7 +3805,7 @@
     ],
     [
      "2026-12-26",
-     1472.3199
+     1469.45
     ]
    ],
    "source": "Yahoo Finance",
