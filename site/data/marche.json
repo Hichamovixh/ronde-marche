@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T13:18:26+00:00",
+ "maj": "2026-12-27T22:17:02+00:00",
  "instruments": [
   {
    "id": "sp500",
@@ -3309,9 +3309,9 @@
    "groupe": "Crypto",
    "unite": "€",
    "mode_variation": "pct",
-   "valeur": 46562.98828125,
+   "valeur": 46651.73828125,
    "date": "2026-12-27",
-   "variation_7j": 7.16,
+   "variation_7j": 7.37,
    "serie": [
     [
      "2026-10-29",
@@ -3551,7 +3551,7 @@
     ],
     [
      "2026-12-27",
-     46562.9883
+     46651.7383
     ]
    ],
    "source": "Yahoo Finance",
@@ -3563,9 +3563,9 @@
    "groupe": "Crypto",
    "unite": "€",
    "mode_variation": "pct",
-   "valeur": 1489.0,
+   "valeur": 1490.6500244140625,
    "date": "2026-12-27",
-   "variation_7j": 3.25,
+   "variation_7j": 3.37,
    "serie": [
     [
      "2026-10-29",
@@ -3805,7 +3805,7 @@
     ],
     [
      "2026-12-27",
-     1489.0
+     1490.65
     ]
    ],
    "source": "Yahoo Finance",
